@@ -91,7 +91,7 @@ https://github.com/skewish/minimal-init-new/ (newest release) --> /mnt/sda8/tmp
 
 15. compile & install util-linux
 ~# cd /mnt/sda8/tmp/util-linux*/
-~# ./configure --prefix=/usr --exec-prefix=/ --enable-sulogin --libdir=/usr/lib
+~# ./configure --prefix=/usr --exec-prefix=/ --without-ncursesw --libdir=/usr/lib
 ~# make CFLAGS=-DUSE_ONELINE
 ~# make DESTDIR=/mnt/sda8 install
 
