@@ -146,7 +146,7 @@ done
 	New password:
 	Re-enter new password:
 
-23. update grub
+23. update grub (rec. password protect grub menu)
 ~# cd /
 ~# umount /dev/sda8
 ~# grub-install /dev/sda
