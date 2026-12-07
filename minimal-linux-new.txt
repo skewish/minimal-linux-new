@@ -40,7 +40,7 @@ https://github.com/skewish/minimal-init-new/ (newest release) --> /mnt/sda8/tmp
 7. unpack files (ed requires lzip), remove tar archives & chown to root
 ~# chown -R 0:0 /mnt/sda8/tmp
 
-8. compile & install a monolithic kernel (rec. disable DRM)
+8. compile & install a monolithic kernel (also disable DRM)
 ~# cd /mnt/sda8/tmp/linux*/
 ~# make clean
 ~# make defconfig
@@ -146,7 +146,7 @@ done
 	New password:
 	Re-enter new password:
 
-23. update grub (rec. consider password protecting grub menu)
+23. update grub (consider password protecting grub menu)
 ~# cd /
 ~# umount /dev/sda8
 ~# grub-install /dev/sda
