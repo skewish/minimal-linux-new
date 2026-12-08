@@ -3,8 +3,8 @@ minimal-linux-new
 1. my parent system pre-build setup (fyi)
 
 -64-bit debian linux on /dev/sda1 (newest release) default installation
--a 10 GB build partition (ex. /dev/sda8)
--typical swap partition (ex. /dev/sda5)
+-a 10 GB build partition (example. /dev/sda8)
+-typical swap partition (example. /dev/sda5)
 -grub on mbr (un-comment GRUB_DISABLE_OS_PROBER=false in /etc/default/grub)
 -internet connection
 
@@ -40,7 +40,7 @@ https://github.com/skewish/minimal-init-new/ (newest release) --> /mnt/sda8/tmp
 7. unpack files (ed requires lzip), remove tar archives & chown to root
 ~# chown -R 0:0 /mnt/sda8/tmp
 
-8. compile & install a monolithic kernel (also disable DRM)
+8. compile & install a monolithic kernel (recommend. also disable DRM)
 ~# cd /mnt/sda8/tmp/linux*/
 ~# make clean
 ~# make defconfig
@@ -146,7 +146,7 @@ done
 	New password:
 	Re-enter new password:
 
-23. update grub (consider password protecting grub menu)
+23. update grub (option. password protect grub menu)
 ~# cd /
 ~# umount /dev/sda8
 ~# grub-install /dev/sda
